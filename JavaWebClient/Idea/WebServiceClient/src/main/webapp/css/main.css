@@ -1,0 +1,321 @@
+.selectable-item {
+    padding: 8px 12px;
+    margin: 2px 0;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.selectable-item:hover {
+    background-color: #f0f0f0;
+}
+
+/* 选中状态 */
+.selectable-item.selected {
+    background-color: #e6f3ff !important;
+    border-color: #007bff !important;
+}
+
+/* 文件特定样式 */
+.file-option {
+    color: #666;
+    /* 文件用灰色 */
+}
+
+/* 训练目录选择器样式 */
+#trainingDirectoryContainer {
+    margin: 10px 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.training-breadcrumb {
+    margin-bottom: 10px;
+    padding: 8px;
+    background: #f5f5f5;
+    border-radius: 4px;
+}
+
+.training-breadcrumb a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.training-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.training-selection-info {
+    margin: 10px 0;
+    padding: 10px;
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    border-radius: 4px;
+    color: #155724;
+    display: none;
+}
+
+#trainingChart {
+    width: 800px;
+    height: 400px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.progress-container {
+    margin: 20px auto;
+    width: 800px;
+    display: block;
+}
+
+.progress-bar {
+    height: 30px;
+    background-color: #f0f0f0;
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.progress {
+    height: 100%;
+    background-color: #4CAF50;
+    width: 0;
+    transition: width 0.5s;
+}
+
+.progress-text {
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+}
+
+.upload-container, .model-container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin: 20px 0;
+}
+
+.form-control {
+    display: inline-block;
+    width: 150px;
+}
+
+.upload-btn, .model-btn, .model-select {
+    color: white;
+    padding: 12px 17px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.upload-btn {
+    background: #ceb8ef;
+    padding: 6px 17px;
+}
+
+.model-btn {
+    background: #92d7e6;
+}
+
+.model-select {
+    background: #ceb8ef;
+}
+
+.upload-btn:hover, .model-btn:hover {
+    background: #814dff;
+}
+
+.file-group {
+    margin: 15px 0;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+}
+
+.file-group label {
+    font-weight: bold;
+    color: #333;
+}
+
+.file-group input[type="text"] {
+    margin: 5px 0;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 300px;
+}
+
+.file-group input[type="file"] {
+    margin: 5px 0;
+}
+
+#uploadProgress {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.file-selector-container {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.path-bar {
+    margin: 10px 0;
+    padding: 10px;
+    background: #f5f5f5;
+    border-radius: 4px;
+}
+
+.parent-btn {
+    padding: 6px 12px;
+    margin-right: 10px;
+    cursor: pointer;
+    background: #4285f4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+.directory-option {
+    padding: 8px 12px;
+    margin: 2px 0;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.directory-option:hover {
+    background-color: #f0f0f0;
+}
+
+.directory-container {
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+#trainingTimeInfo {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #e9ecef;
+    margin-top: 10px;
+}
+
+#trainingTimeInfo div {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #495057;
+}
+
+#trainingStatus {
+    font-weight: bold;
+    color: #007bff;
+}
+
+#trainingTimeInfo {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+#trainingTimeInfo div {
+    margin: 4px 0;
+    color: #495057;
+    display: flex;
+    justify-content: space-between;
+}
+
+#trainingTimeInfo span {
+    font-weight: bold;
+    color: #007bff;
+}
+
+#dataLoadingSection, #trainingSection {
+    padding: 10px;
+    background: white;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #dee2e6;
+}
+
+#dataLoadingSection {
+    border-left: 4px solid #17a2b8;
+}
+
+#trainingSection {
+    border-left: 4px solid #28a745;
+}
+
+
+/* 外层容器：统一控制表单布局 */
+.params-container {
+    max-width: 600px;
+    margin: 20px 0;
+    display: grid;
+    grid-template-columns: 140px 1fr; /* 固定标签宽度，输入框自适应 */
+    gap: 12px 16px; /* 行列间距 */
+    align-items: center; /* 垂直居中对齐 */
+}
+
+/* 标签样式：右对齐 + 统一宽度 */
+.params-label {
+    text-align: right;
+    color: #333;
+    font-size: 14px;
+    padding-right: 8px;
+}
+
+/* 输入框/下拉框样式：统一高度和边框 */
+.params-input, .params-select {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* 下拉框特殊样式 */
+.params-select {
+    background-color: #f0e6ff;
+    color: #6a4c93;
+    border-color: #d8bfe8;
+}
+
+/* 标题样式 */
+.params-title {
+    grid-column: 1 / -1; /* 跨列显示 */
+    color: #d63384;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #f8d7da;
+}
+
